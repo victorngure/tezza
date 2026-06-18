@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+    <changeSet id="1775810486721-2" author="vngure">
+        <createSequence incrementBy="1" sequenceName="maker_checker_config_sequence" startValue="1"/>
+    </changeSet>
+    <changeSet id="1775810486721-3" author="vngure">
+        <createTable tableName="maker_checker_config">
+            <column name="id" type="BIGINT">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_maker_checker_config"/>
+            </column>
+            <column name="created_at" type="DATETIME"/>
+            <column name="modified_at" type="DATETIME"/>
+            <column name="created_by" type="VARCHAR(255)"/>
+            <column name="modified_by" type="VARCHAR(255)"/>
+            <column name="operation_key" type="VARCHAR(255)"/>
+            <column name="total_levels" type="INTEGER"/>
+            <column name="status" type="VARCHAR(255)"/>
+            <column name="allow_same_user" type="BOOLEAN"/>
+        </createTable>
+    </changeSet>
+
+</databaseChangeLog>

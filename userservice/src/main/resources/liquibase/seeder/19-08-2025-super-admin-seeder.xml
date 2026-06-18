@@ -1,0 +1,34 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+    <changeSet id="1755577959504-15" author="vngure">
+        <loadData
+                file="liquibase/data/user.csv"
+                tableName="users"
+                separator=","
+                quotchar="&quot;">
+            <column name="id" type="NUMERIC"/>
+            <column name="created_at" type="DATETIME" defaultValueComputed="CURRENT_TIMESTAMP"/>
+            <column name="modified_at" type="DATETIME" defaultValueComputed="CURRENT_TIMESTAMP"/>
+            <column name="created_by" type="VARCHAR(255)"/>
+            <column name="modified_by" type="VARCHAR(255)"/>
+            <column name="user_id" type="VARCHAR(255)"/>
+            <column name="external_user_id" type="VARCHAR(255)"/>
+            <column name="full_names" type="VARCHAR(255)"/>
+            <column name="username" type="VARCHAR(255)"/>
+            <column name="email" type="VARCHAR(255)"/>
+            <column name="phone_number" type="VARCHAR(255)"/>
+            <column name="password" type="VARCHAR(255)"/>
+            <column name="status" type="VARCHAR(255)"/>
+            <column name="external_status" type="VARCHAR(255)"/>
+            <column name="national_id" type="VARCHAR(255)"/>
+            <column name="user_type" type="VARCHAR(255)"/>
+            <column name="fcm_token" type="VARCHAR(255)"/>
+            <column name="role_id" type="NUMERIC"/>
+            <column name="last_login_date" type="DATETIME" defaultValueComputed="CURRENT_TIMESTAMP"/>
+        </loadData>
+    </changeSet>
+</databaseChangeLog>

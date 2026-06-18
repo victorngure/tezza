@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+    <changeSet id="1778600117997-2" author="vngure">
+        <createSequence incrementBy="1" sequenceName="user_totp_recovery_codes_sequence" startValue="1"/>
+    </changeSet>
+    <changeSet id="1778600117997-4" author="vngure">
+        <createTable tableName="user_totp_recovery_codes">
+            <column name="id" type="BIGINT">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_user_totp_recovery_codes"/>
+            </column>
+            <column name="user_id" type="BIGINT"/>
+            <column name="code_hash" type="VARCHAR(255)"/>
+            <column name="used" type="BOOLEAN"/>
+            <column name="used_at" type="DATETIME"/>
+        </createTable>
+    </changeSet>
+    <changeSet id="1778600117997-5" author="vngure">
+        <addForeignKeyConstraint baseColumnNames="user_id" baseTableName="user_totp_recovery_codes"
+                                 constraintName="FK_USER_TOTP_RECOVERY_CODES_ON_USER" referencedColumnNames="id"
+                                 referencedTableName="users"/>
+    </changeSet>
+
+</databaseChangeLog>

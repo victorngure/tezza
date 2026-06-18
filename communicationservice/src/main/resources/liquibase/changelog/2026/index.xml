@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+    <include file="liquibase/changelog/2026/23-02-2026-create-sms-entity.xml"/>
+    <include file="liquibase/changelog/2026/03-03-2026-refactor-sms-to-message.xml"/>
+    <include file="/liquibase/changelog/2026/04-05-2026-alter-message-entity.xml"/>
+</databaseChangeLog>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+    <include file="liquibase/changelog/2026/07-01-2026-alter-loan-applications-entity.xml"/>
+    <include file="liquibase/changelog/2026/09-01-2026-alter-loan-contract-entity.xml"/>
+    <include file="liquibase/changelog/2026/12-01-2026-alter-loan-contracts-entity.xml"/>
+    <include file="liquibase/changelog/2026/12-01-2026-alter-loan-applications-entity.xml"/>
+    <include file="liquibase/changelog/2026/12-01-2026-alter-loan-topup-requests-entity.xml"/>
+    <include file="liquibase/changelog/2026/09-01-2026-alter-loan-charges-entity.xml"/>
+    <include file="liquibase/changelog/2026/09-01-2026-alter-loan-disbursement-entity.xml"/>
+    <include file="liquibase/changelog/2026/09-01-2026-alter-payment-schedule-entity.xml"/>
+    <include file="liquibase/changelog/2026/10-01-2026-alter-repayment-schedule-request-entity.xml"/>
+    <include file="liquibase/changelog/2026/13-02-2026-alter-loan-contract-entity.xml"/>
+    <include file="liquibase/changelog/2026/20-02-2026-alter-repayment-schedule-entity.xml"/>
+    <include file="liquibase/changelog/2026/20-02-2026-alter-loan-contracts-entity.xml"/>
+    <include file="liquibase/changelog/2026/23-02-2026-create-repayment-reminder-entity.xml"/>
+    <include file="liquibase/changelog/2026/23-02-2026-alter-repayment-schedule-entity.xml"/>
+    <include file="liquibase/changelog/2026/07-03-2026-alter-loan-contract-entity.xml"/>
+    <include file="/liquibase/changelog/2026/10-03-2026-alter-loan-applications-entity.xml"/>
+    <include file="liquibase/changelog/2026/10-03-2026-alter-loan-contracts-entity.xml"/>
+    <include file="liquibase/changelog/2026/08-04-2026-alter-loan-contract-entity.xml"/>
+</databaseChangeLog>

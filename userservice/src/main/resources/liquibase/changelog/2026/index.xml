@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+
+    <include file="liquibase/changelog/2026/07-01-2026-alter-score-cards-entity.xml"/>
+    <include file="liquibase/changelog/2026/22-01-2026-create-access-rules-entity.xml"/>
+    <include file="liquibase/changelog/2026/05-01-2026-alter-otp-entity.xml"/>
+    <include file="liquibase/changelog/2026/06-01-2026-alter-access-rule-entity.xml"/>
+    <include file="liquibase/changelog/2026/18-02-2026-alter-users-entity.xml"/>
+    <include file="liquibase/changelog/2026/24-02-2026-alter-score-card-entity.xml"/>
+    <include file="liquibase/changelog/2026/03-03-2026-alter-users-entity.xml"/>
+    <include file="liquibase/changelog/2026/03-03-2026-create-lead-entity.xml"/>
+    <include file="liquibase/changelog/2026/03-03-2026-alter-leads-entity.xml"/>
+    <include file="liquibase/changelog/2026/03-03-alter-onboarding-entity.xml"/>
+    <include file="/liquibase/changelog/2026/05-03-2026-alter-users-entity.xml"/>
+    <include file="liquibase/changelog/2026/05-03-2026-create-revoked-tokens-entity.xml"/>
+    <include file="liquibase/changelog/2026/15-04-2026-create-security-question-entity.xml"/>
+    <include file="liquibase/changelog/2026/15-04-2026-create-user-security-questions-entity.xml"/>
+    <include file="liquibase/changelog/2026/15-04-2026-create-password-reset-request-entity.xml"/>
+    <include file="liquibase/changelog/2026/22-04-2026-alter-users-entity.xml"/>
+    <include file="liquibase/changelog/2026/12-06-2026-alter-entity-users.xml"/>
+    <include file="liquibase/changelog/2026/12-05-2026-create-totp-recovery-codes-entity.xml"/>
+    <include file="liquibase/changelog/2026/18-06-2026-create-customer-entity.xml"/>
+</databaseChangeLog>

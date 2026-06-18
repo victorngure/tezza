@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+    <include file="liquibase/changelog/2026/09-01-2026-alter-c2b-result-request-entity.xml"/>
+    <include file="liquibase/changelog/2026/12-01-2026-alter-b2c-result-request-entity.xml"/>
+    <include file="liquibase/changelog/2026/12-01-2026-alter-b2c-transaction-entity.xml"/>
+    <include file="liquibase/changelog/2026/16-02-2026-create-account-balance-request-entity.xml"/>
+    <include file="liquibase/changelog/2026/16-02-2026-create-account-entity.xml"/>
+    <include file="liquibase/changelog/2026/09-03-2026-alter-disbursement-reqests-entity.xml"/>
+    <include file="liquibase/changelog/2026/10-03-2026-alter-b2c-disbursement-request-loan-references-type.xml"/>
+    <include file="/liquibase/changelog/2026/10-03-2026-alter-b2c-transaction-entity.xml"/>
+    <include file="liquibase/changelog/2026/08-04-2026-alter-c2b-transactions-entity.xml"/>
+</databaseChangeLog>

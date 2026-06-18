@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+    <changeSet id="1776191703765-1" author="skinyanjui">
+        <dropColumn columnName="temp_data" tableName="ussd_session"/>
+
+        <dropColumn columnName="ussd_temp_data" tableName="ussd_session"/>
+
+        <dropColumn columnName="ussd_token" tableName="ussd_session"/>
+    </changeSet>
+    <changeSet id="1776191703765-2" author="skinyanjui">
+        <addColumn tableName="ussd_session">
+            <column name="temp_data" type="TEXT"/>
+        </addColumn>
+    </changeSet>
+    <changeSet id="1776191703765-4" author="skinyanjui">
+        <addColumn tableName="ussd_session">
+            <column name="ussd_temp_data" type="TEXT"/>
+        </addColumn>
+    </changeSet>
+    <changeSet id="1776191703765-6" author="skinyanjui">
+        <addColumn tableName="ussd_session">
+            <column name="ussd_token" type="TEXT"/>
+        </addColumn>
+    </changeSet>
+
+</databaseChangeLog>

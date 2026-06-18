@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+
+    <include file="liquibase/changelog/2025/19-08-2025-create-role-entity.xml"/>
+    <include file="/liquibase/changelog/2025/19-08-2025-create-user-entity.xml" />
+    <include file="liquibase/changelog/2025/20-08-2025-create-boarding-entity.xml"/>
+    <include file="liquibase/changelog/2025/27-08-2025-create-otp-entity.xml"/>
+    <include file="liquibase/changelog/2025/03-09-2025-create-collateral-entity.xml"/>
+    <include file="liquibase/changelog/2025/03-09-2025-create-colateral-request-entity.xml"/>
+    <include file="liquibase/changelog/2025/04-09-2025-create-loan-history-request-entity.xml"/>
+    <include file="liquibase/changelog/2025/04-09-2025-create-loan-history-entity.xml"/>
+    <include file="liquibase/changelog/2025/24-09-2025-add-loan-history-column-to-loan-history-entity.xml"/>
+    <include file="liquibase/changelog/2025/03-11-2025-alter-users-entity.xml"/>
+    <include file="liquibase/changelog/2025/06-11-2025-alter-entity-onboarding-requests.xml"/>
+</databaseChangeLog>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+        http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.6.xsd">
+    <changeSet id="1770884884649-1" author="vngure">
+        <preConditions onFail="MARK_RAN">
+            <columnExists tableName="b2c_transactions"
+                          columnName="callback_received"/>
+        </preConditions>
+        <addDefaultValue
+                tableName="b2c_transactions"
+                columnName="callback_received"
+                defaultValueBoolean="false"/>
+        <addDefaultValue
+                tableName="b2c_transactions"
+                columnName="dynamics_notified"
+                defaultValueBoolean="false"/>
+    </changeSet>
+
+</databaseChangeLog>

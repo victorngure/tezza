@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+
+    <changeSet id="1741132800000-1" author="vngure">
+        <createSequence incrementBy="1" sequenceName="revoked_token_sequence" startValue="1"/>
+    </changeSet>
+
+    <changeSet id="1741132800000-2" author="vngure">
+        <createTable tableName="revoked_tokens">
+            <column name="id" type="BIGINT">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_revoked_tokens"/>
+            </column>
+            <column name="jti" type="VARCHAR(255)">
+                <constraints nullable="false" unique="true" uniqueConstraintName="uk_revoked_tokens_jti"/>
+            </column>
+            <column name="user_id" type="BIGINT"/>
+            <column name="expires_at" type="DATETIME">
+                <constraints nullable="false"/>
+            </column>
+            <column name="revoked_at" type="DATETIME">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+    </changeSet>
+
+    <changeSet id="1741132800000-3" author="vngure">
+        <createIndex indexName="idx_revoked_tokens_jti" tableName="revoked_tokens">
+            <column name="jti"/>
+        </createIndex>
+    </changeSet>
+
+    <changeSet id="1741132800000-4" author="vngure">
+        <createIndex indexName="idx_revoked_tokens_expires_at" tableName="revoked_tokens">
+            <column name="expires_at"/>
+        </createIndex>
+    </changeSet>
+
+</databaseChangeLog>

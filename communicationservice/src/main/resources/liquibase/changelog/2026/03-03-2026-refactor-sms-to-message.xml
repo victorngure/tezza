@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+
+    <changeSet id="20260303-1-rename-sms-sequence" author="codex">
+        <preConditions onFail="MARK_RAN">
+            <sequenceExists sequenceName="sms_sequence"/>
+        </preConditions>
+        <renameSequence oldSequenceName="sms_sequence" newSequenceName="message_sequence"/>
+    </changeSet>
+
+    <changeSet id="20260303-2-rename-sms-table" author="codex">
+        <preConditions onFail="MARK_RAN">
+            <tableExists tableName="sms"/>
+        </preConditions>
+        <renameTable oldTableName="sms" newTableName="message"/>
+    </changeSet>
+
+    <changeSet id="20260303-3-rename-pk-sms" author="codex">
+        <preConditions onFail="MARK_RAN">
+            <tableExists tableName="message"/>
+        </preConditions>
+        <dropPrimaryKey tableName="message"/>
+        <addPrimaryKey tableName="message" columnNames="id" constraintName="pk_message"/>
+    </changeSet>
+
+    <changeSet id="20260303-4-add-message-channel" author="codex">
+        <preConditions onFail="MARK_RAN">
+            <tableExists tableName="message"/>
+        </preConditions>
+        <addColumn tableName="message">
+            <column name="channel" type="VARCHAR(255)"/>
+        </addColumn>
+        <update tableName="message">
+            <column name="channel" value="SMS"/>
+            <where>channel IS NULL</where>
+        </update>
+    </changeSet>
+
+</databaseChangeLog>

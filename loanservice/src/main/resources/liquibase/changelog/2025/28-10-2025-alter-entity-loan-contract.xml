@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+    <changeSet id="1761630615255-1" author="vngure">
+        <addColumn tableName="loan_contracts">
+            <column name="amount_due" type="DECIMAL"/>
+            <column name="amount_paid" type="DECIMAL"/>
+            <column name="outstanding_interest" type="DECIMAL"/>
+            <column name="outstanding_principal" type="DECIMAL"/>
+            <column name="total_outstanding_balance" type="DECIMAL"/>
+        </addColumn>
+    </changeSet>
+
+</databaseChangeLog>

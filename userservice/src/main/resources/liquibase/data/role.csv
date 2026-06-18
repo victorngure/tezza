@@ -1,0 +1,3 @@
+id,created_at,modified_at,created_by,modified_by,name,description,status
+1,"CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","system","system","ROLE_SUPER_ADMIN","Super Administrator role with full system privileges","ACTIVE"
+2,"CURRENT_TIMESTAMP","CURRENT_TIMESTAMP","system","system","ROLE_CUSTOMER","Customer role with standard access privileges","ACTIVE"

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+    <changeSet id="1761664912157-1" author="vngure">
+        <createSequence incrementBy="1" sequenceName="loan_repayment_sequence" startValue="1"/>
+    </changeSet>
+    <changeSet id="1761664912157-2" author="vngure">
+        <createTable tableName="loan_repayment">
+            <column name="id" type="BIGINT">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_loan_repayment"/>
+            </column>
+            <column name="created_at" type="DATETIME"/>
+            <column name="modified_at" type="DATETIME"/>
+            <column name="created_by" type="VARCHAR(255)"/>
+            <column name="modified_by" type="VARCHAR(255)"/>
+            <column name="loan_contract_id" type="BIGINT"/>
+            <column name="amount" type="DECIMAL"/>
+            <column name="phone_number" type="VARCHAR(255)"/>
+            <column name="loan_reference" type="VARCHAR(255)"/>
+            <column name="transaction_id" type="VARCHAR(255)"/>
+            <column name="status" type="VARCHAR(255)"/>
+            <column name="status_description" type="VARCHAR(255)"/>
+            <column name="repayment_reference" type="VARCHAR(255)"/>
+        </createTable>
+    </changeSet>
+    <changeSet id="1761664912157-5" author="vngure">
+        <addForeignKeyConstraint baseColumnNames="loan_contract_id" baseTableName="loan_repayment"
+                                 constraintName="FK_LOAN_REPAYMENT_ON_LOANCONTRACT" referencedColumnNames="id"
+                                 referencedTableName="loan_contracts"/>
+    </changeSet>
+
+</databaseChangeLog>

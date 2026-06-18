@@ -1,0 +1,29 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Maven / Gradle
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+userservice/.env
+gatewayservice/.env
+communicationservice/.env
+productservice/.env
+loanservice/.env
+loanservice/liquibase.properties
+auditservice/.env
+dispatcher/.env

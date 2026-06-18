@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+    <include file="/liquibase/changelog/2025/06-10-2025-create-audit-events-entity.xml"/>
+    <include file="liquibase/changelog/2025/08-01-2025-add-audit-sequence-to-audit-events-entity.xml"/>
+</databaseChangeLog>

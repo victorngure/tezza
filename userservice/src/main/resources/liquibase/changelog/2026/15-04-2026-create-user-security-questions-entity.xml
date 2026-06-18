@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.31.xsd"
+        objectQuotingStrategy="QUOTE_ONLY_RESERVED_WORDS">
+    <changeSet id="1776283602540-3" author="vngure">
+        <createSequence incrementBy="1" sequenceName="user_security_question_sequence" startValue="1"/>
+    </changeSet>
+    <changeSet id="1776283602540-6" author="vngure">
+        <createTable tableName="user_security_questions">
+            <column name="id" type="BIGINT">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_user_security_questions"/>
+            </column>
+            <column name="created_at" type="DATETIME"/>
+            <column name="modified_at" type="DATETIME"/>
+            <column name="created_by" type="VARCHAR(255)"/>
+            <column name="modified_by" type="VARCHAR(255)"/>
+            <column name="user_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="security_question_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="answer_hash" type="VARCHAR(255)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="status" type="VARCHAR(255)">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+    </changeSet>
+    <changeSet id="1776283602540-8" author="vngure">
+        <addForeignKeyConstraint baseColumnNames="security_question_id" baseTableName="user_security_questions"
+                                 constraintName="FK_USER_SECURITY_QUESTIONS_ON_SECURITY_QUESTION"
+                                 referencedColumnNames="id" referencedTableName="security_questions"/>
+    </changeSet>
+    <changeSet id="1776283602540-9" author="vngure">
+        <addForeignKeyConstraint baseColumnNames="user_id" baseTableName="user_security_questions"
+                                 constraintName="FK_USER_SECURITY_QUESTIONS_ON_USER" referencedColumnNames="id"
+                                 referencedTableName="users"/>
+    </changeSet>
+
+</databaseChangeLog>

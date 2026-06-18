@@ -1,0 +1,2 @@
+id,created_at,modified_at,created_by,modified_by,user_id,external_user_id,full_names,username,email,phone_number,password,status,external_status,national_id,user_type,fcm_token,role_id,last_login_date
+1,CURRENT_TIMESTAMP,CURRENT_TIMESTAMP,system,system,USR-AD-0001,superadmin,Super Admin,admin@mwananachigo.com,admin@mwananachigo.com,254700000001,$2a$10$H7RNXP6OqUypHVQB0bHLKuu0SZhouyqdOzbwXwMbMn7wXcu0Y4wKG,ACTIVE,ACTIVE,00000000,ADMIN,,1,CURRENT_TIMESTAMP

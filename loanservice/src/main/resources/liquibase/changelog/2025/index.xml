@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+    <include file="liquibase/changelog/2025/02-10-2025-create-loan-applications-entity.xml"/>
+    <include file="/liquibase/changelog/2025/01-01-2025-create-loan-contract-entity.xml"/>
+    <include file="liquibase/changelog/2025/02-10-2025-create-loan-charges-entity-xml.xml"/>
+    <include file="liquibase/changelog/2025/02-10-2025-create-repayment-schedule-entity.xml"/>
+    <include file="liquibase/changelog/2025/06-01-2025-create-loan-booking-request-entity.xml"/>
+    <include file="liquibase/changelog/2025/06-01-update-loan-application-entity.xml"/>
+    <include file="/liquibase/changelog/2025/06-01-2025-create-loan-disbursement-status-request-entity.xml"/>
+    <include file="liquibase/changelog/2025/07-10-2025-create-repayment-schedule-entity.xml"/>
+    <include file="/liquibase/changelog/2025/07-10-2025-create-loan-disbursements-entity.xml"/>
+    <include file="liquibase/changelog/2025/07-01-2025-add-columns-to-loan-applications.xml"/>
+    <include file="liquibase/changelog/2025/28-10-2025-alter-entity-loan-contract.xml"/>
+    <include file="liquibase/changelog/2025/28-10-2025-alter-entity-loan_disbursement_status_requests.xml"/>
+    <include file="liquibase/changelog/2025/28-10-2025-create-loan-repayments-entity.xml"/>
+    <include file="liquibase/changelog/2025/06-11-2025-alter-entity-loan-contracts.xml"/>
+    <include file="liquibase/changelog/2025/06-11-2025-alter-entity-loan-applications.xml"/>
+    <include file="liquibase/changelog/2025/06-11-2025-create-entity-loan-topup-requests.xml"/>
+</databaseChangeLog>
